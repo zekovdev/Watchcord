@@ -1,0 +1,6 @@
+Netflix, HBO Max, YouTube, Prime Video and Discord are trademarks of their respective owners.
+This independent client uses the following icons to identify their services.
+https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.png
+https://www.hbomax.com/dotcom/img/hbomax/apple-touch-icon.png
+https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144_v2.png
+https://m.media-amazon.com/images/G/01/digital/video/DVUI/favicons/apple-touch-icon-152x152.png
